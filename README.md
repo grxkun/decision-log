@@ -2,7 +2,7 @@
 
 Claude makes 20 decisions building your feature. The session ends. The reasoning disappears.
 
-[![GitHub stars](https://img.shields.io/github/stars/grxkun/decision-log?style=flat)](https://github.com/grxkun/decision-log/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![X](https://img.shields.io/badge/X-@grxkun-black)](https://x.com/grxkun)
+[![GitHub stars](https://img.shields.io/github/stars/grxkun/decision-log?style=flat)](https://github.com/grxkun/decision-log/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![X](https://img.shields.io/badge/X-@grxxxkun-black)](https://x.com/grxxxkun)
 
 A Claude Code skill that appends a structured `.decisions.md` to your project after every significant choice — what was decided, why, what was rejected, and when to revisit it.
 
